@@ -1,0 +1,1 @@
+SURSImageCall is a method where one can input a filename as a string and if that file exists within the SURS Library it will convert the file into a 2D Texture. This is the Method that SURS is based around and all SURS Extensions use. When writing a SURS Extension be sure to use this method to ensure compatibility and readability of your code.
