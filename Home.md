@@ -1,0 +1,2 @@
+Welcome to the VSLCodeBank wiki!
+VSL has created a custom code bank for use in Signalis, this code bank can help with using methods that are easier to reference then doing the command normally through C#. This Wiki will Explain some of the Methods Within. 
